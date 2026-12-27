@@ -1,0 +1,1 @@
+{"dependencies":{"cors":"^2.8.5","express":"^4.19.2","socket.io":"^4.7.5"},"description":"KaamSetu Prayagraj backend — Node.js + Express + Socket.IO (demo, JSON persistence)","main":"server.js","name":"kaamsetu-backend","scripts":{"dev":"node --watch server.js","start":"node server.js"},"version":"1.0.0","devDependencies":{"socket.io-client":"^4.8.4"}}
